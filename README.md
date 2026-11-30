@@ -62,7 +62,7 @@ py -3.12 -m venv .venv
 & '.\.venv\Scripts\python.exe' -B -m streamlit run app.py --server.address 127.0.0.1 --server.port 8503
 ```
 
-On Linux, use a Python 3.12 virtual environment and `.venv/bin/python`. Following project source licence and owner publication approval, put only the verified staged files in a fresh GitHub repository. Choose the repository, branch, `app.py` and Python 3.12 in Streamlit Community Cloud. The app runs on packaged artifacts and requires no credentials. [Community Cloud deployment](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+On Linux, use a Python 3.12 virtual environment and `.venv/bin/python`. In Streamlit Community Cloud, select `Psalmmy007/Capital360`, branch `main`, entry point `app.py` and Python 3.12. The app runs on packaged artifacts and requires no secrets. [Community Cloud deployment](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 
 ## Automated checks
 
@@ -70,4 +70,4 @@ After installation, run `python -B -m unittest discover -s tests -v`. The public
 
 ## Licence and attribution
 
-The project software licence is subject to owner approval. The World Bank Global Findex extract retains CC BY 4.0 attribution. The Kiva source was released under CC0 1.0 and the public package credits Kiva. The Capital360 mark uses project-authored SVG geometry based on the supplied arc-and-bars concept. The prior asset is excluded. [Data terms and credits](docs/PUBLIC_INTELLIGENCE_SOURCES.md)
+Original Capital360 software and associated documentation are released under the [MIT License](LICENSE). The World Bank Global Findex extract retains [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) attribution to the World Bank. The Kiva v5 source was released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) and the public package credits Kiva. [Data terms and credits](docs/PUBLIC_INTELLIGENCE_SOURCES.md)

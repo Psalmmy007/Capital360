@@ -1,13 +1,14 @@
 {
   "profile": "public_intelligence_preview",
-  "publication_status": "data_clearance_recorded_owner_publication_and_project_license_pending",
+  "publication_status": "owner_approved_for_publication",
   "entrypoint": "app.py",
   "python": "3.12",
   "files": {
     ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
     ".gitignore": "05722d4439f5667ea9d5e29cd85a36395e5199830c546d4425f32b2f4bb3a71e",
     ".streamlit/config.toml": "0f8849983057291b08d2865b2738b352e286b12f388742a2b4da35616f933a9d",
-    "README.md": "57d1803dc8a819d42c3d8088698fb7c7ee0d2b03fe74465f4327394312a13401",
+    "LICENSE": "0834d980c567f03a382ea92f729a2f6962122e5a9de8389d314c2f668e96562f",
+    "README.md": "7517650014a9fc5d50bd0f2640eddcc68ddee8f6e242be11022f97648d667fe3",
     "analysis/analyze.py": "1992d6cbf77fe152a51804703062c708a9e9072384281cecfe46ec177434c2ac",
     "analysis/prepare_public_findex.py": "783fc8a63eb5af24ee347d03c689189ae0e167d9cc9ffcbcb245451c44383f57",
     "analysis/prepare_public_kiva.py": "9b43cef5e3cfd1214d0f9ef77445f5d0853f82d4fcb8c00c140bac845e4e9f31",
@@ -32,5 +33,6 @@
     "screening.py": "3c2c40049e7bc1d3a558fb0c9286ce2bd94a2c704adc986fc663255db6a3ecdf",
     "tests/test_public_final.py": "213bb9fe028d7b01840b1d4454e93c87719e9c6fa432b7827d0afcae883c1ba9",
     "ui.py": "e5e3cd2ff2c5b89ab2c87b4aee69fd473c4a7718b7a5fda23d37d0fd48ddb8a2"
-  }
+  },
+  "source_license": "MIT"
 }
