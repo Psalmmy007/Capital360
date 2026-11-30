@@ -13,7 +13,7 @@
     "analysis/prepare_public_findex.py": "783fc8a63eb5af24ee347d03c689189ae0e167d9cc9ffcbcb245451c44383f57",
     "analysis/prepare_public_kiva.py": "9b43cef5e3cfd1214d0f9ef77445f5d0853f82d4fcb8c00c140bac845e4e9f31",
     "analysis/simulate.py": "3a03a64c451ffe7f5443008898f47f32af821df72eded8b7ba6f039ceda32bac",
-    "app.py": "df5af2bb3d5e347d9840ce3a75f6db9534a680394d0fa068a69d6ff357cb647a",
+    "app.py": "00b01304162ad68a37856bc3f1124305a402f85431e626f60454b62ea305e7e6",
     "assets/capital360-mark.svg": "f8d8b882254d2831c364bdde6f18c0a7ef39322841f540c6456b55464ebcee98",
     "assets/institutional.css": "89725e4bd0ca58e26c60f81364d271ff30e65556cc78f2dd8b3241d424b70087",
     "assets/screenshots/executive.jpg": "fd7f06ecd00e2bbba9e95d08c2a8b029578c7fa002c90f6603356adb42650b15",
@@ -31,7 +31,7 @@
     "public_release/app.py": "65e735798c5951737471a08aab626b882ff61301c69af48c0cc4206c2e81879e",
     "requirements.txt": "a031d8993eb211c95e5cf8fd03a852e68a6c2734b020f48d47d2daf3daa53bb5",
     "screening.py": "3c2c40049e7bc1d3a558fb0c9286ce2bd94a2c704adc986fc663255db6a3ecdf",
-    "tests/test_public_final.py": "213bb9fe028d7b01840b1d4454e93c87719e9c6fa432b7827d0afcae883c1ba9",
+    "tests/test_public_final.py": "cdc433159f2aa5692f53800a944786f7147bda83d1acda63062fb348e4e587f9",
     "ui.py": "e5e3cd2ff2c5b89ab2c87b4aee69fd473c4a7718b7a5fda23d37d0fd48ddb8a2"
   },
   "source_license": "MIT"

@@ -40,7 +40,24 @@ class PublicFinalTest(unittest.TestCase):
         self.assertEqual(len(app.get("plotly_chart")), 1)
         click("Continue to fictional use of proceeds")
         click("Screen fictional example")
-        self.assertTrue(any("Human review required" in item.value for item in app.warning))
+        self.assertFalse(app.warning)
+        headings = [header.value for header in app.header]
+        self.assertIn("Preliminary assessment", headings)
+        self.assertIn("Verification considerations", headings)
+        copy = [item.value for item in app.markdown]
+        self.assertIn(
+            "This assessment highlights potential SDG 12 relevance based on the stated financing purpose and supporting excerpt. "
+            "Final consideration should be based on institutional review and available evidence.",
+            copy,
+        )
+        self.assertIn(
+            "Review the financed activity, attributable spend, and supporting documentation before confirming eligibility or setting a monitoring target.",
+            copy,
+        )
+        self.assertTrue(any(
+            "Confirm the financed activity and supporting evidence before discussing eligibility or establishing a monitoring target."
+            in item.proto.body for item in app.get("html")
+        ))
         click("Continue to synthetic allocation")
         app.selectbox(key="_intelligence_scenario_market").select("Harbour District").run()
         app.number_input(key="_intelligence_budget_usd").set_value(12_000).run()
@@ -60,7 +77,7 @@ class PublicFinalTest(unittest.TestCase):
             "Executive summary", "Nigeria", "59.73%", "Harbour District", "12,000.00", "10,000.00", "2,000.00",
             "Complete gaps covered</dt><dd>2", "83.33%", "Materials recovered", "100</dd>", "140</dd>", "40 kg", "Monthly",
             "Waste operations lead", "Material recovery logs and weighing records.", "Evidence Assurance and Governance",
-            "Independent human validation is pending", "fitted ML model is excluded", "Technical Traceability Appendix",
+            "Human review required", "Independent human validation is pending", "fitted ML model is excluded", "Technical Traceability Appendix",
             "screening-decision-1.1.0", "findex-country-2024-v1", "sdg12-project-monitoring-1.0.0",
             "Capital360 synthetic scenario v1", "kiva-public-aggregate-v5-1", 'viewBox="0 0 64 64"',
         ):

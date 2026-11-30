@@ -208,7 +208,10 @@ def screen():
     if current:
         assessment = current["assessment"]
         section("Preliminary assessment")
-        st.warning("Human review required. This edition uses frozen rules with no fitted model.")
+        st.write(
+            "This assessment highlights potential SDG 12 relevance based on the stated financing purpose and supporting excerpt. "
+            "Final consideration should be based on institutional review and available evidence."
+        )
         st.write(f"Rule assessment · {LABELS[assessment['rule']]}")
         st.write(f"Potential SDG alignment · {current['alignment']}")
         section("Supporting excerpt")
@@ -217,9 +220,9 @@ def screen():
                 st.write(f"{item['clause']} · {item['target']} · {item['status']}")
         else:
             st.caption("No qualifying excerpt was detected in this description.")
-        section("Human verification requirements")
-        st.write(current["verification"])
-        insight("Recommended next action", "Confirm the financed activity and supporting evidence before discussing eligibility or setting a monitoring target.")
+        section("Verification considerations")
+        st.write("Review the financed activity, attributable spend, and supporting documentation before confirming eligibility or setting a monitoring target.")
+        insight("Recommended next action", "Confirm the financed activity and supporting evidence before discussing eligibility or establishing a monitoring target.")
         st.button("Clear fictional assessment", on_click=clear_screening, args=(PROFILE,))
     st.caption("The example is unrelated to any person or historical financing record. Clean energy alone primarily relates to SDG 7.")
     st.button("Continue to synthetic allocation", on_click=navigate, args=(ALLOCATE,))
