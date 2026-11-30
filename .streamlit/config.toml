@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#087F5B"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0C1E2B"
+font = "sans serif"
+headingFontSizes = ["2rem", "1.375rem", "1.125rem"]
+headingFontWeights = [700, 650, 650]
+baseRadius = "0.3125rem"
+borderColor = "#D9E3E9"
+
+[theme.sidebar]
+primaryColor = "#5DE4AD"
+backgroundColor = "#0C1E2B"
+secondaryBackgroundColor = "#183543"
+textColor = "#DCE7ED"
+borderColor = "#38515F"
+
+[client]
+toolbarMode = "minimal"
+disableDataExport = true
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true

@@ -1,0 +1,889 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "dataset": "Global Findex Database 2025",
+    "dataset_version": "findex-country-2024-v1",
+    "survey_year": 2024,
+    "population": "National civilian, noninstitutionalized adults aged 15 and above",
+    "source_url": "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/GlobalFindexDatabase2025.csv",
+    "release_url": "https://www.worldbank.org/en/publication/globalfindex/download-data",
+    "glossary_url": "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/GlobalFindex2025-glossary.xlsx",
+    "methodology_url": "https://www.worldbank.org/en/publication/globalfindex/methodology",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "licence_evidence_url": "https://reproducibility.worldbank.org/catalog/693/study-description",
+    "terms_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+    "source_sha256": "dce89f60a9aceaf60a7be62b56b6a52e4d47405ee48fe2e2227da60f2a9d51cd",
+    "glossary_sha256": "8eb99754e6e18d6831c133cc743d8207cc657baedc3447588a574fd3d935f923",
+    "attribution": "The World Bank: Global Findex Database 2025: World Bank country-level data, based on Gallup World Poll surveys.",
+    "definitions": {
+      "fi_account_pct": "The percentage of respondents who report having an account (by themselves or together with someone else) at a bank or another similar financial institution.",
+      "mobile_money_account_pct": "The percentage of respondents who report personally using a mobile money service in the past year.",
+      "financial_access_gap_pct": "100 minus the financial institution account percentage. This is the share without a bank or similar financial institution account. It can include mobile money users and does not measure the share without any account."
+    },
+    "indicators": {
+      "fi_account_pct": {
+        "source_field": "fiaccount_t_d",
+        "glossary_code": "fiaccount.t.d",
+        "name": "Bank or similar financial institution account (%, age 15+)",
+        "definition": "The percentage of respondents who report having an account (by themselves or together with someone else) at a bank or another similar financial institution."
+      },
+      "mobile_money_account_pct": {
+        "source_field": "mobileaccount_t_d",
+        "glossary_code": "mobileaccount.t.d",
+        "name": "Mobile money account (%, age 15+)",
+        "definition": "The percentage of respondents who report personally using a mobile money service in the past year."
+      }
+    },
+    "transformation": "Selected survey year 2024, all-adult national groups and economy rows. Retained economy code and name and two indicators, expressed source proportions as percentages, and preserved missing estimates as null.",
+    "limits": "National survey estimates describe adults aged 15 and above in the surveyed economy. Account measures can overlap. Missing values are unavailable. Neither account ownership nor its complement measures an individual borrower, present investment demand or portfolio credit risk."
+  },
+  "countries": [
+    {
+      "code": "ALB",
+      "country": "Albania",
+      "fi_account_pct": 46.069250627042,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "ARE",
+      "country": "United Arab Emirates",
+      "fi_account_pct": 71.2338540604071,
+      "mobile_money_account_pct": 43.9240388230564
+    },
+    {
+      "code": "ARG",
+      "country": "Argentina",
+      "fi_account_pct": 72.898994670764,
+      "mobile_money_account_pct": 56.7395436775823
+    },
+    {
+      "code": "ARM",
+      "country": "Armenia",
+      "fi_account_pct": 70.5332707203152,
+      "mobile_money_account_pct": 17.3602692204797
+    },
+    {
+      "code": "AUS",
+      "country": "Australia",
+      "fi_account_pct": 98.0103778290099,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "AUT",
+      "country": "Austria",
+      "fi_account_pct": 99.5084974640411,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "AZE",
+      "country": "Azerbaijan",
+      "fi_account_pct": 56.304665557395694,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "BEL",
+      "country": "Belgium",
+      "fi_account_pct": 98.2369093220798,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "BEN",
+      "country": "Benin",
+      "fi_account_pct": 19.9061777922869,
+      "mobile_money_account_pct": 44.8728519417161
+    },
+    {
+      "code": "BFA",
+      "country": "Burkina Faso",
+      "fi_account_pct": 20.5498915198531,
+      "mobile_money_account_pct": 44.1573641486017
+    },
+    {
+      "code": "BGD",
+      "country": "Bangladesh",
+      "fi_account_pct": 32.947893699904,
+      "mobile_money_account_pct": 20.768372550151
+    },
+    {
+      "code": "BGR",
+      "country": "Bulgaria",
+      "fi_account_pct": 84.7243949771558,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "BHR",
+      "country": "Bahrain",
+      "fi_account_pct": 82.3220521049445,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "BIH",
+      "country": "Bosnia and Herzegovina",
+      "fi_account_pct": 77.4588922946912,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "BLZ",
+      "country": "Belize",
+      "fi_account_pct": 67.3044577018725,
+      "mobile_money_account_pct": 13.6663450906245
+    },
+    {
+      "code": "BOL",
+      "country": "Bolivia",
+      "fi_account_pct": 53.4880593057616,
+      "mobile_money_account_pct": 19.9779285324343
+    },
+    {
+      "code": "BRA",
+      "country": "Brazil",
+      "fi_account_pct": 85.5727692108885,
+      "mobile_money_account_pct": 58.1666157171296
+    },
+    {
+      "code": "BWA",
+      "country": "Botswana",
+      "fi_account_pct": 41.6043563988356,
+      "mobile_money_account_pct": 51.617815726863
+    },
+    {
+      "code": "CAN",
+      "country": "Canada",
+      "fi_account_pct": 98.4047126063262,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "CHE",
+      "country": "Switzerland",
+      "fi_account_pct": 98.412309687795,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "CHL",
+      "country": "Chile",
+      "fi_account_pct": 85.0691778196127,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "CHN",
+      "country": "China",
+      "fi_account_pct": 89.3830319754266,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "CIV",
+      "country": "Cote d'Ivoire",
+      "fi_account_pct": 16.8252204502837,
+      "mobile_money_account_pct": 53.3817787682129
+    },
+    {
+      "code": "CMR",
+      "country": "Cameroon",
+      "fi_account_pct": 20.9972994048439,
+      "mobile_money_account_pct": 55.0654518411428
+    },
+    {
+      "code": "COD",
+      "country": "Congo, Dem. Rep.",
+      "fi_account_pct": 13.5068648234481,
+      "mobile_money_account_pct": 35.1182388076236
+    },
+    {
+      "code": "COG",
+      "country": "Congo, Rep.",
+      "fi_account_pct": 14.7200013718558,
+      "mobile_money_account_pct": 51.5921177135768
+    },
+    {
+      "code": "COL",
+      "country": "Colombia",
+      "fi_account_pct": 43.3789764558029,
+      "mobile_money_account_pct": 39.1465592561995
+    },
+    {
+      "code": "COM",
+      "country": "Comoros",
+      "fi_account_pct": 40.8476637365756,
+      "mobile_money_account_pct": 14.093786340933
+    },
+    {
+      "code": "CRI",
+      "country": "Costa Rica",
+      "fi_account_pct": 71.3527070793642,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "CYP",
+      "country": "Cyprus",
+      "fi_account_pct": 96.1259312935907,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "CZE",
+      "country": "Czechia",
+      "fi_account_pct": 92.2832885462025,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "DEU",
+      "country": "Germany",
+      "fi_account_pct": 98.2983235670699,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "DNK",
+      "country": "Denmark",
+      "fi_account_pct": 98.6505141065248,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "DOM",
+      "country": "Dominican Republic",
+      "fi_account_pct": 63.2920319196292,
+      "mobile_money_account_pct": 18.0158284310334
+    },
+    {
+      "code": "DZA",
+      "country": "Algeria",
+      "fi_account_pct": 35.2901069097173,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "ECU",
+      "country": "Ecuador",
+      "fi_account_pct": 63.9477052517082,
+      "mobile_money_account_pct": 10.084864572168
+    },
+    {
+      "code": "EGY",
+      "country": "Egypt, Arab Rep.",
+      "fi_account_pct": 35.2735535270536,
+      "mobile_money_account_pct": 15.6072041150034
+    },
+    {
+      "code": "ESP",
+      "country": "Spain",
+      "fi_account_pct": 98.3807416463989,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "EST",
+      "country": "Estonia",
+      "fi_account_pct": 98.9011091256392,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "ETH",
+      "country": "Ethiopia",
+      "fi_account_pct": 48.4704021453687,
+      "mobile_money_account_pct": 9.45488963590303
+    },
+    {
+      "code": "FIN",
+      "country": "Finland",
+      "fi_account_pct": 99.842681813058,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "FRA",
+      "country": "France",
+      "fi_account_pct": 99.1902372350206,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "GAB",
+      "country": "Gabon",
+      "fi_account_pct": 24.8315311680186,
+      "mobile_money_account_pct": 61.6415501329653
+    },
+    {
+      "code": "GBR",
+      "country": "United Kingdom",
+      "fi_account_pct": 99.2843092777584,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "GEO",
+      "country": "Georgia",
+      "fi_account_pct": 78.8236410959339,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "GHA",
+      "country": "Ghana",
+      "fi_account_pct": 38.7411033756908,
+      "mobile_money_account_pct": 78.2813635015091
+    },
+    {
+      "code": "GIN",
+      "country": "Guinea",
+      "fi_account_pct": 16.903357058626,
+      "mobile_money_account_pct": 25.8219395095297
+    },
+    {
+      "code": "GMB",
+      "country": "Gambia, The",
+      "fi_account_pct": 30.8469116498275,
+      "mobile_money_account_pct": 19.0885437839158
+    },
+    {
+      "code": "GRC",
+      "country": "Greece",
+      "fi_account_pct": 88.5519759112244,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "GTM",
+      "country": "Guatemala",
+      "fi_account_pct": 37.5315800570324,
+      "mobile_money_account_pct": 3.30010499165557
+    },
+    {
+      "code": "HKG",
+      "country": "Hong Kong SAR, China",
+      "fi_account_pct": 97.3080247282368,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "HND",
+      "country": "Honduras",
+      "fi_account_pct": 39.2730540490633,
+      "mobile_money_account_pct": 10.8892564565658
+    },
+    {
+      "code": "HRV",
+      "country": "Croatia",
+      "fi_account_pct": 92.6404988027313,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "HUN",
+      "country": "Hungary",
+      "fi_account_pct": 86.9605630769545,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "IDN",
+      "country": "Indonesia",
+      "fi_account_pct": 52.3919068755803,
+      "mobile_money_account_pct": 22.0129024040787
+    },
+    {
+      "code": "IND",
+      "country": "India",
+      "fi_account_pct": 88.6553603205458,
+      "mobile_money_account_pct": 23.1007553610962
+    },
+    {
+      "code": "IRL",
+      "country": "Ireland",
+      "fi_account_pct": 98.2929182250875,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "IRN",
+      "country": "Iran, Islamic Rep.",
+      "fi_account_pct": 91.0610044635676,
+      "mobile_money_account_pct": 13.1040104950472
+    },
+    {
+      "code": "IRQ",
+      "country": "Iraq",
+      "fi_account_pct": 28.2661962517236,
+      "mobile_money_account_pct": 11.8649862957934
+    },
+    {
+      "code": "ISL",
+      "country": "Iceland",
+      "fi_account_pct": 99.8548358099717,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "ISR",
+      "country": "Israel",
+      "fi_account_pct": 89.2691974119826,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "ITA",
+      "country": "Italy",
+      "fi_account_pct": 86.0191093278992,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "JOR",
+      "country": "Jordan",
+      "fi_account_pct": 39.5770643161593,
+      "mobile_money_account_pct": 20.5639167812616
+    },
+    {
+      "code": "JPN",
+      "country": "Japan",
+      "fi_account_pct": 98.5235592091779,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "KAZ",
+      "country": "Kazakhstan",
+      "fi_account_pct": 84.197222954461,
+      "mobile_money_account_pct": 48.8575255414164
+    },
+    {
+      "code": "KEN",
+      "country": "Kenya",
+      "fi_account_pct": 45.4278443671719,
+      "mobile_money_account_pct": 87.4994112747318
+    },
+    {
+      "code": "KGZ",
+      "country": "Kyrgyz Republic",
+      "fi_account_pct": 69.9585473294406,
+      "mobile_money_account_pct": 31.0351086424767
+    },
+    {
+      "code": "KHM",
+      "country": "Cambodia",
+      "fi_account_pct": 37.2688784718531,
+      "mobile_money_account_pct": 16.8896940797193
+    },
+    {
+      "code": "KOR",
+      "country": "Korea, Rep.",
+      "fi_account_pct": 96.7437490239302,
+      "mobile_money_account_pct": 60.1022032736356
+    },
+    {
+      "code": "KWT",
+      "country": "Kuwait",
+      "fi_account_pct": 74.4578561430281,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "LAO",
+      "country": "Lao PDR",
+      "fi_account_pct": 37.2299012091574,
+      "mobile_money_account_pct": 11.8384276782264
+    },
+    {
+      "code": "LBN",
+      "country": "Lebanon",
+      "fi_account_pct": 21.5510154560225,
+      "mobile_money_account_pct": 2.71589794245283
+    },
+    {
+      "code": "LBR",
+      "country": "Liberia",
+      "fi_account_pct": 13.8832555942459,
+      "mobile_money_account_pct": 47.5292537260812
+    },
+    {
+      "code": "LBY",
+      "country": "Libya",
+      "fi_account_pct": 33.1190908215163,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "LKA",
+      "country": "Sri Lanka",
+      "fi_account_pct": 81.2270145589498,
+      "mobile_money_account_pct": 2.99616477602989
+    },
+    {
+      "code": "LSO",
+      "country": "Lesotho",
+      "fi_account_pct": 33.5292030790839,
+      "mobile_money_account_pct": 53.4728194557147
+    },
+    {
+      "code": "LTU",
+      "country": "Lithuania",
+      "fi_account_pct": 98.9947155941499,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "LVA",
+      "country": "Latvia",
+      "fi_account_pct": 94.9733099977296,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "MAR",
+      "country": "Morocco",
+      "fi_account_pct": 42.4611317241808,
+      "mobile_money_account_pct": 5.87569734038546
+    },
+    {
+      "code": "MDA",
+      "country": "Moldova",
+      "fi_account_pct": 55.544249263449,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "MDG",
+      "country": "Madagascar",
+      "fi_account_pct": 9.45326625355516,
+      "mobile_money_account_pct": 19.3550167093779
+    },
+    {
+      "code": "MEX",
+      "country": "Mexico",
+      "fi_account_pct": 52.3891069771973,
+      "mobile_money_account_pct": 10.4373885346548
+    },
+    {
+      "code": "MKD",
+      "country": "North Macedonia",
+      "fi_account_pct": 84.2548648905347,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "MLI",
+      "country": "Mali",
+      "fi_account_pct": 18.4475281208862,
+      "mobile_money_account_pct": 48.3876158762192
+    },
+    {
+      "code": "MLT",
+      "country": "Malta",
+      "fi_account_pct": 96.5581295334766,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "MNE",
+      "country": "Montenegro",
+      "fi_account_pct": 75.4116297013886,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "MNG",
+      "country": "Mongolia",
+      "fi_account_pct": 98.2178823543849,
+      "mobile_money_account_pct": 64.0304313560419
+    },
+    {
+      "code": "MOZ",
+      "country": "Mozambique",
+      "fi_account_pct": 25.0840349014967,
+      "mobile_money_account_pct": 45.7209859704018
+    },
+    {
+      "code": "MRT",
+      "country": "Mauritania",
+      "fi_account_pct": 27.3142609920985,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "MUS",
+      "country": "Mauritius",
+      "fi_account_pct": 89.5179808040253,
+      "mobile_money_account_pct": 10.1270671725304
+    },
+    {
+      "code": "MWI",
+      "country": "Malawi",
+      "fi_account_pct": 12.4066910444222,
+      "mobile_money_account_pct": 47.3991978362086
+    },
+    {
+      "code": "MYS",
+      "country": "Malaysia",
+      "fi_account_pct": 87.1831030376046,
+      "mobile_money_account_pct": 44.5049316596793
+    },
+    {
+      "code": "NAM",
+      "country": "Namibia",
+      "fi_account_pct": 62.6974953762263,
+      "mobile_money_account_pct": 48.4473580646797
+    },
+    {
+      "code": "NER",
+      "country": "Niger",
+      "fi_account_pct": 12.6669935650172,
+      "mobile_money_account_pct": 5.70037064304953
+    },
+    {
+      "code": "NGA",
+      "country": "Nigeria",
+      "fi_account_pct": 59.7277056302937,
+      "mobile_money_account_pct": 32.7907521346508
+    },
+    {
+      "code": "NIC",
+      "country": "Nicaragua",
+      "fi_account_pct": 21.505281642248,
+      "mobile_money_account_pct": 8.0878133137991
+    },
+    {
+      "code": "NLD",
+      "country": "Netherlands",
+      "fi_account_pct": 99.171512250031,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "NOR",
+      "country": "Norway",
+      "fi_account_pct": 98.5561571037813,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "NPL",
+      "country": "Nepal",
+      "fi_account_pct": 57.5256880551031,
+      "mobile_money_account_pct": 10.583436494561
+    },
+    {
+      "code": "NZL",
+      "country": "New Zealand",
+      "fi_account_pct": 97.8647563722742,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "OMN",
+      "country": "Oman",
+      "fi_account_pct": 69.5361597212358,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "PAK",
+      "country": "Pakistan",
+      "fi_account_pct": 18.2812619629943,
+      "mobile_money_account_pct": 18.3578643242878
+    },
+    {
+      "code": "PAN",
+      "country": "Panama",
+      "fi_account_pct": 60.8679811683188,
+      "mobile_money_account_pct": 38.0533533318218
+    },
+    {
+      "code": "PER",
+      "country": "Peru",
+      "fi_account_pct": 49.8244622119048,
+      "mobile_money_account_pct": 42.4973370328842
+    },
+    {
+      "code": "PHL",
+      "country": "Philippines",
+      "fi_account_pct": 33.5357459413507,
+      "mobile_money_account_pct": 28.8000006326383
+    },
+    {
+      "code": "POL",
+      "country": "Poland",
+      "fi_account_pct": 86.1367117566539,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "PRT",
+      "country": "Portugal",
+      "fi_account_pct": 91.3973440748621,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "PRY",
+      "country": "Paraguay",
+      "fi_account_pct": 45.5472583248714,
+      "mobile_money_account_pct": 35.9483792606455
+    },
+    {
+      "code": "PSE",
+      "country": "West Bank and Gaza",
+      "fi_account_pct": 38.6652297395515,
+      "mobile_money_account_pct": 6.16316870884664
+    },
+    {
+      "code": "ROU",
+      "country": "Romania",
+      "fi_account_pct": 71.3366719002898,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "RUS",
+      "country": "Russian Federation",
+      "fi_account_pct": 79.2440188909643,
+      "mobile_money_account_pct": 5.81761873044621
+    },
+    {
+      "code": "SAU",
+      "country": "Saudi Arabia",
+      "fi_account_pct": 77.9538335253319,
+      "mobile_money_account_pct": 36.5012282127332
+    },
+    {
+      "code": "SEN",
+      "country": "Senegal",
+      "fi_account_pct": 48.0495953309074,
+      "mobile_money_account_pct": 66.912648954156
+    },
+    {
+      "code": "SGP",
+      "country": "Singapore",
+      "fi_account_pct": 97.8190914887032,
+      "mobile_money_account_pct": 56.4689658881854
+    },
+    {
+      "code": "SLE",
+      "country": "Sierra Leone",
+      "fi_account_pct": 15.0133411940838,
+      "mobile_money_account_pct": 32.1957258314931
+    },
+    {
+      "code": "SLV",
+      "country": "El Salvador",
+      "fi_account_pct": 42.8629056957133,
+      "mobile_money_account_pct": 5.84358193880142
+    },
+    {
+      "code": "SRB",
+      "country": "Serbia",
+      "fi_account_pct": 83.2544458500274,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "SVK",
+      "country": "Slovak Republic",
+      "fi_account_pct": 92.2151184719611,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "SVN",
+      "country": "Slovenia",
+      "fi_account_pct": 98.7472573239817,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "SWE",
+      "country": "Sweden",
+      "fi_account_pct": 98.5654945145745,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "SWZ",
+      "country": "Eswatini",
+      "fi_account_pct": 43.1356221547265,
+      "mobile_money_account_pct": 50.4069175550071
+    },
+    {
+      "code": "TCD",
+      "country": "Chad",
+      "fi_account_pct": 15.0020897881618,
+      "mobile_money_account_pct": 13.3358944308869
+    },
+    {
+      "code": "TGO",
+      "country": "Togo",
+      "fi_account_pct": 32.4420270880364,
+      "mobile_money_account_pct": 47.9918378510191
+    },
+    {
+      "code": "THA",
+      "country": "Thailand",
+      "fi_account_pct": 91.1189013823774,
+      "mobile_money_account_pct": 41.6773814169066
+    },
+    {
+      "code": "TJK",
+      "country": "Tajikistan",
+      "fi_account_pct": 52.4742715123661,
+      "mobile_money_account_pct": 14.4302101156965
+    },
+    {
+      "code": "TTO",
+      "country": "Trinidad and Tobago",
+      "fi_account_pct": 74.5920641469519,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "TUN",
+      "country": "Tunisia",
+      "fi_account_pct": 37.7371170345078,
+      "mobile_money_account_pct": 2.64562932813293
+    },
+    {
+      "code": "TUR",
+      "country": "Turkiye",
+      "fi_account_pct": 81.5082105452521,
+      "mobile_money_account_pct": 23.3225245914149
+    },
+    {
+      "code": "TWN",
+      "country": "Taiwan, China",
+      "fi_account_pct": 95.6207098673629,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "TZA",
+      "country": "Tanzania",
+      "fi_account_pct": 21.944173366806,
+      "mobile_money_account_pct": 52.8539837276394
+    },
+    {
+      "code": "UGA",
+      "country": "Uganda",
+      "fi_account_pct": 26.1733236510639,
+      "mobile_money_account_pct": 67.7382954204934
+    },
+    {
+      "code": "UKR",
+      "country": "Ukraine",
+      "fi_account_pct": 87.581225854266,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "URY",
+      "country": "Uruguay",
+      "fi_account_pct": 73.7451275567861,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "USA",
+      "country": "United States",
+      "fi_account_pct": 97.0230983290589,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "UZB",
+      "country": "Uzbekistan",
+      "fi_account_pct": 59.6583830145186,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "VEN",
+      "country": "Venezuela, RB",
+      "fi_account_pct": 86.3742959267735,
+      "mobile_money_account_pct": 33.7396758777699
+    },
+    {
+      "code": "VNM",
+      "country": "Viet Nam",
+      "fi_account_pct": 69.8541923118974,
+      "mobile_money_account_pct": 38.7232839913373
+    },
+    {
+      "code": "XKX",
+      "country": "Kosovo",
+      "fi_account_pct": 64.1617721717113,
+      "mobile_money_account_pct": null
+    },
+    {
+      "code": "ZAF",
+      "country": "South Africa",
+      "fi_account_pct": 78.4330264359328,
+      "mobile_money_account_pct": 31.623201671299
+    },
+    {
+      "code": "ZMB",
+      "country": "Zambia",
+      "fi_account_pct": 24.072373432087,
+      "mobile_money_account_pct": 69.3107512524696
+    },
+    {
+      "code": "ZWE",
+      "country": "Zimbabwe",
+      "fi_account_pct": 21.5661530622998,
+      "mobile_money_account_pct": 43.3317368740992
+    }
+  ]
+}

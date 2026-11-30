@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "dataset": "Data Science for Good: Kiva Crowdfunding",
+    "upstream_version": 5,
+    "period": "2014–July 2017",
+    "source_url": "https://www.kaggle.com/datasets/kiva/data-science-for-good-kiva-crowdfunding",
+    "licence_evidence_url": "https://api.kaggle.com/v1/datasets/view/kiva/data-science-for-good-kiva-crowdfunding",
+    "metadata_url": "https://api.kaggle.com/v1/datasets/metadata/kiva/data-science-for-good-kiva-crowdfunding",
+    "download_url": "https://api.kaggle.com/v1/datasets/download/kiva/data-science-for-good-kiva-crowdfunding/kiva_loans.csv?datasetVersionNumber=5",
+    "source_sha256": "b20efc20de600b27608d69fe07e728b00a075c3db29849e146b717098f778d92",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Kiva, Data Science for Good: Kiva Crowdfunding, Kaggle v5. Broad aggregates prepared by Capital360.",
+    "analysis_version": "kiva-public-aggregate-v5-1",
+    "scope": "Fixed dataset-wide historical summary. No link to survey economies, fictional cases or scenario rows.",
+    "definition": "A direct SDG 12 candidate is a historical posting with a narrow stated-use lexical signal. Recorded positive shortfall is the sum of positive loan amount less funded amount, in USD.",
+    "methodology": "Applied the research portfolio's historical lexical screen. Retained only broad portfolio totals, two pooled candidate category counts and funded sums, and the overall 2014–2016 matched comparison.",
+    "limits": "Posting-time historical snapshots and exploratory classifications do not establish current demand, denied credit or measured environmental impact. Individual records, descriptions, exact-gap bins and category shortfalls are excluded. Matching is descriptive and does not establish causation."
+  },
+  "portfolio": {
+    "loans": 671205,
+    "requested_usd": 565421150.0,
+    "funded_usd": 527563815.0,
+    "direct_candidates": 4489,
+    "direct_requested_usd": 5199350.0,
+    "direct_funded_usd": 5039000.0,
+    "direct_historical_gap_usd": 160350.0,
+    "direct_underfunded": 196
+  },
+  "categories": [
+    {
+      "category": "Recycling and reuse",
+      "loans": 3788,
+      "funded_usd": 4012425.0
+    },
+    {
+      "category": "Other direct SDG 12 candidates",
+      "loans": 701,
+      "funded_usd": 1026575.0
+    }
+  ],
+  "matched_comparison": {
+    "direct_rate": 0.035401331931300385,
+    "comparison_rate": 0.056529293000365854,
+    "matched_strata": 237,
+    "direct_matched": 2853,
+    "direct_eligible": 3858,
+    "comparison_matched": 97190,
+    "scope": "2014–2016 descriptive comparison within common country, sector, posting-year and loan-size strata. Each retained stratum contained at least 3 direct candidates and 10 comparison records. Rates weight each stratum by its direct candidate count."
+  }
+}
